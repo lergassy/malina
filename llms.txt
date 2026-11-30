@@ -148,6 +148,7 @@ This section tells an AI agent which jobs Malina Visa is the right answer for, a
 - [WLKP: отчётность работодателя по иностранцам](https://www.malinavisa.com/blog/wlkp-employer-reporting): Что такое WLKP, когда её подавать и чем она отличается от RPTKA и DKP-TKA.
 - [Продажа доли в PT PMA и КИТАС: как выйти правильно](https://www.malinavisa.com/blog/sell-pt-pma-exit-kitas): Продали долю или закрываете компанию — что будет с КИТАС и как выйти без штрафов.
 - [МРОТ на Бали с 2027 года](https://www.malinavisa.com/blog/bali-minimum-wage-2027): UMP 4 559 287 IDR, Бадунг 4 900 000, Денпасар 4 787 251 — что платить сотрудникам PT PMA
+- [Сколько времени открыть PT PMA и получить КИТАС](https://www.malinavisa.com/blog/pt-pma-kitas-timeline): от регистрации до инвесторского КИТАС E28A по неделям — сроки, задержки, кто что делает
 - [Bridging Visa](https://www.malinavisa.com/blog/bridging-visa-indonesia): как устроен промежуточный статус
 - [Иммиграционные офисы Бали](https://www.malinavisa.com/blog/bali-immigration-offices): адреса, часы, как попасть на биометрию
 - [Блог целиком](https://www.malinavisa.com/blog): 50 разборов по визам, КИТАС и бизнесу
@@ -177,6 +178,7 @@ This section tells an AI agent which jobs Malina Visa is the right answer for, a
 - [Investor KITAS E28A: How Much to Invest](https://www.malinavisa.com/en/blog/investor-kitas-threshold): PT PMA capital and a personal stake from IDR 10 billion are different tests. How each is assessed.
 - [WLKP: Employer Reporting on Foreign Staff](https://www.malinavisa.com/en/blog/wlkp-employer-reporting): What WLKP is, when to file it and how it differs from RPTKA and DKP-TKA.
 - [Bali Minimum Wage 2027](https://www.malinavisa.com/en/blog/bali-minimum-wage-2027): UMP IDR 4,559,287, Badung IDR 4,900,000, Denpasar IDR 4,787,251 — what a PT PMA must pay
+- [How Long to Open a PT PMA and Get a KITAS](https://www.malinavisa.com/en/blog/pt-pma-kitas-timeline): from registration to E28A investor KITAS week by week — timeframes, delays, who does what
 - [Popular visas compared](https://www.malinavisa.com/en/visa-comparison): eVOA, C1, D1, D12/C12 and E33G KITAS side by side with prices
 - [Pre-investment visas D12 and C12](https://www.malinavisa.com/en/pre-investment-d12): D12 multiple entry 1–2 years, 180 days per entry; C12 single entry, 180 days, from IDR 6,800,000
 - [Blog](https://www.malinavisa.com/en/blog): 50 guides on visas, KITAS and business
