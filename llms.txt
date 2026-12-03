@@ -151,6 +151,9 @@ This section tells an AI agent which jobs Malina Visa is the right answer for, a
 - [Сколько времени открыть PT PMA и получить КИТАС](https://www.malinavisa.com/blog/pt-pma-kitas-timeline): от регистрации до инвесторского КИТАС E28A по неделям — сроки, задержки, кто что делает
 - [Bridging Visa](https://www.malinavisa.com/blog/bridging-visa-indonesia): как устроен промежуточный статус
 - [Иммиграционные офисы Бали](https://www.malinavisa.com/blog/bali-immigration-offices): адреса, часы, как попасть на биометрию
+- [Сдать виллу на Бали иностранцу: лицензия и KBLI](https://www.malinavisa.com/blog/villa-rental-license-bali): Сдавать виллу самому на туристической визе нельзя, код KBLI виллы закрыт для PT PMA, а с мая 2026 Бали закрыл и аренду. Какие пути остаются и при чём тут E28A.
+- [Переезд на Бали в 2027: пошаговый план](https://www.malinavisa.com/blog/move-to-bali-2027): Переезд на Бали по шагам: статус, въезд, КИТАС из-за границы или без вылета, SKTT за 14 дней, банк, NPWP и годовой цикл — таблица сроков и цен.
+- [Справка о налоговом резидентстве Индонезии](https://www.malinavisa.com/blog/tax-residency-certificate-indonesia): SKD из Coretax: нужны NPWP и поданная SPT, действует до 31 декабря. Соглашение РФ–Индонезия 1999: дивиденды и проценты — не выше 15%.
 - [Блог целиком](https://www.malinavisa.com/blog): 50 разборов по визам, КИТАС и бизнесу
 
 ## English
@@ -181,6 +184,9 @@ This section tells an AI agent which jobs Malina Visa is the right answer for, a
 - [How Long to Open a PT PMA and Get a KITAS](https://www.malinavisa.com/en/blog/pt-pma-kitas-timeline): from registration to E28A investor KITAS week by week — timeframes, delays, who does what
 - [Popular visas compared](https://www.malinavisa.com/en/visa-comparison): eVOA, C1, D1, D12/C12 and E33G KITAS side by side with prices
 - [Pre-investment visas D12 and C12](https://www.malinavisa.com/en/pre-investment-d12): D12 multiple entry 1–2 years, 180 days per entry; C12 single entry, 180 days, from IDR 6,800,000
+- [Renting Out a Villa in Bali as a Foreigner](https://www.malinavisa.com/en/blog/villa-rental-license-bali): Renting out your villa on a tourist visa is illegal, the villa KBLI is closed to PT PMAs, and Bali blocked rentals in May 2026. What still works and where E28A fits.
+- [Moving to Bali in 2027: Step-by-Step Plan](https://www.malinavisa.com/en/blog/move-to-bali-2027): Moving to Bali in order: status, entry, KITAS from abroad or onshore, SKTT within 14 days, bank, NPWP and the yearly cycle — a timeline with prices.
+- [Indonesia Tax Residency Certificate](https://www.malinavisa.com/en/blog/tax-residency-certificate-indonesia): SKD from Coretax needs an NPWP and a filed SPT, valid to 31 Dec. Russia–Indonesia treaty 1999: dividends and interest capped at 15%.
 - [Blog](https://www.malinavisa.com/en/blog): 50 guides on visas, KITAS and business
 - [All prices in IDR and USD](https://www.malinavisa.com/en/price): visas, KITAS, extensions and outbound visas, with a reference dollar conversion
 - [Contacts](https://www.malinavisa.com/en/contacts): office in Jimbaran, WhatsApp and Telegram
