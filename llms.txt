@@ -154,6 +154,9 @@ This section tells an AI agent which jobs Malina Visa is the right answer for, a
 - [Сдать виллу на Бали иностранцу: лицензия и KBLI](https://www.malinavisa.com/blog/villa-rental-license-bali): Сдавать виллу самому на туристической визе нельзя, код KBLI виллы закрыт для PT PMA, а с мая 2026 Бали закрыл и аренду. Какие пути остаются и при чём тут E28A.
 - [Переезд на Бали в 2027: пошаговый план](https://www.malinavisa.com/blog/move-to-bali-2027): Переезд на Бали по шагам: статус, въезд, КИТАС из-за границы или без вылета, SKTT за 14 дней, банк, NPWP и годовой цикл — таблица сроков и цен.
 - [Справка о налоговом резидентстве Индонезии](https://www.malinavisa.com/blog/tax-residency-certificate-indonesia): SKD из Coretax: нужны NPWP и поданная SPT, действует до 31 декабря. Соглашение РФ–Индонезия 1999: дивиденды и проценты — не выше 15%.
+- [Рабочий КИТАС через OSS с 23.11.2026](https://www.malinavisa.com/blog/oss-work-kitas-2026): С 23 ноября новые RPTKA и Notifikasi подаются через OSS. Что по-прежнему идёт через TKA Online, где теперь виза и что проверить в аккаунте компании.
+- [Списание налоговых штрафов до 31.12.2026](https://www.malinavisa.com/blog/tax-penalty-waiver-2026): До 31 декабря — 100% списания штрафов за просроченные SPT и уплату, потом 50% и 25%. Условия, кому из иностранцев это нужно и как подать заявление.
+- [BPJS для иностранца с КИТАС: взносы](https://www.malinavisa.com/blog/bpjs-foreigner-kitas): Кто из иностранцев обязан вступить в BPJS, как считается взнос 5% с потолком 12 млн IDR, кто ещё входит в страховку и сколько платит компания в трудовую систему.
 - [Блог целиком](https://www.malinavisa.com/blog): 50 разборов по визам, КИТАС и бизнесу
 
 ## English
@@ -187,6 +190,9 @@ This section tells an AI agent which jobs Malina Visa is the right answer for, a
 - [Renting Out a Villa in Bali as a Foreigner](https://www.malinavisa.com/en/blog/villa-rental-license-bali): Renting out your villa on a tourist visa is illegal, the villa KBLI is closed to PT PMAs, and Bali blocked rentals in May 2026. What still works and where E28A fits.
 - [Moving to Bali in 2027: Step-by-Step Plan](https://www.malinavisa.com/en/blog/move-to-bali-2027): Moving to Bali in order: status, entry, KITAS from abroad or onshore, SKTT within 14 days, bank, NPWP and the yearly cycle — a timeline with prices.
 - [Indonesia Tax Residency Certificate](https://www.malinavisa.com/en/blog/tax-residency-certificate-indonesia): SKD from Coretax needs an NPWP and a filed SPT, valid to 31 Dec. Russia–Indonesia treaty 1999: dividends and interest capped at 15%.
+- [Work KITAS via OSS from 23 Nov 2026](https://www.malinavisa.com/en/blog/oss-work-kitas-2026): Since 23 November new RPTKA and Notifikasi filings go through OSS. What still runs on TKA Online, where the visa is filed and what to check in your company account.
+- [Tax penalty waiver until 31 Dec 2026](https://www.malinavisa.com/en/blog/tax-penalty-waiver-2026): Until 31 December, 100% of penalties for late SPT filings and payments are waived, then 50% and 25%. Conditions, which foreigners need it and how to apply.
+- [BPJS for foreigners with a KITAS](https://www.malinavisa.com/en/blog/bpjs-foreigner-kitas): Which foreigners must join BPJS, how the 5% contribution with a IDR 12 million cap works, who else is covered and what the company pays into employment insurance.
 - [Blog](https://www.malinavisa.com/en/blog): 50 guides on visas, KITAS and business
 - [All prices in IDR and USD](https://www.malinavisa.com/en/price): visas, KITAS, extensions and outbound visas, with a reference dollar conversion
 - [Contacts](https://www.malinavisa.com/en/contacts): office in Jimbaran, WhatsApp and Telegram
