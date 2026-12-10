@@ -157,6 +157,9 @@ This section tells an AI agent which jobs Malina Visa is the right answer for, a
 - [Рабочий КИТАС через OSS с 23.11.2026](https://www.malinavisa.com/blog/oss-work-kitas-2026): С 23 ноября новые RPTKA и Notifikasi подаются через OSS. Что по-прежнему идёт через TKA Online, где теперь виза и что проверить в аккаунте компании.
 - [Списание налоговых штрафов до 31.12.2026](https://www.malinavisa.com/blog/tax-penalty-waiver-2026): До 31 декабря — 100% списания штрафов за просроченные SPT и уплату, потом 50% и 25%. Условия, кому из иностранцев это нужно и как подать заявление.
 - [BPJS для иностранца с КИТАС: взносы](https://www.malinavisa.com/blog/bpjs-foreigner-kitas): Кто из иностранцев обязан вступить в BPJS, как считается взнос 5% с потолком 12 млн IDR, кто ещё входит в страховку и сколько платит компания в трудовую систему.
+- [Компания-учредитель PT PMA: документы](https://www.malinavisa.com/blog/pt-pma-corporate-shareholder): Что нотариус просит от компании-акционера, где нужен апостиль, а где легализация (ОАЭ), как раскрыть бенефициара и почему такая схема не даёт инвесторский КИТАС.
+- [Миноритарий в PT PMA: права и устав](https://www.malinavisa.com/blog/minority-shareholder-pt-pma): Кворумы 2/3 и 3/4, выкуп акций по справедливой цене, преимущественное право на новые акции, созыв собрания с 10% — и какие пункты добавить в устав до регистрации.
+- [Подписать документы PT PMA удалённо](https://www.malinavisa.com/blog/sign-pt-pma-documents-remotely): Что признаёт закон об электронных подписях, когда хватит собрания по видео или письменного решения, что подписывается только у нотариуса и как работает доверенность с апостилем.
 - [Блог целиком](https://www.malinavisa.com/blog): 50 разборов по визам, КИТАС и бизнесу
 
 ## English
@@ -193,6 +196,9 @@ This section tells an AI agent which jobs Malina Visa is the right answer for, a
 - [Work KITAS via OSS from 23 Nov 2026](https://www.malinavisa.com/en/blog/oss-work-kitas-2026): Since 23 November new RPTKA and Notifikasi filings go through OSS. What still runs on TKA Online, where the visa is filed and what to check in your company account.
 - [Tax penalty waiver until 31 Dec 2026](https://www.malinavisa.com/en/blog/tax-penalty-waiver-2026): Until 31 December, 100% of penalties for late SPT filings and payments are waived, then 50% and 25%. Conditions, which foreigners need it and how to apply.
 - [BPJS for foreigners with a KITAS](https://www.malinavisa.com/en/blog/bpjs-foreigner-kitas): Which foreigners must join BPJS, how the 5% contribution with a IDR 12 million cap works, who else is covered and what the company pays into employment insurance.
+- [Corporate shareholder of a PT PMA: documents](https://www.malinavisa.com/en/blog/pt-pma-corporate-shareholder): What the notary asks of a corporate shareholder, where an apostille works and where legalisation is needed (UAE), how to disclose the beneficial owner and why this does not give an investor KITAS.
+- [Minority shareholder in a PT PMA](https://www.malinavisa.com/en/blog/minority-shareholder-pt-pma): 2/3 and 3/4 majorities, buy-out at a fair price, first refusal on new shares, calling a meeting with 10% — and which clauses to add to the articles before registration.
+- [Signing PT PMA documents remotely](https://www.malinavisa.com/en/blog/sign-pt-pma-documents-remotely): What the e-signature law recognises, when a video meeting or written resolution is enough, what must be signed before a notary and how an apostilled power of attorney works.
 - [Blog](https://www.malinavisa.com/en/blog): 50 guides on visas, KITAS and business
 - [All prices in IDR and USD](https://www.malinavisa.com/en/price): visas, KITAS, extensions and outbound visas, with a reference dollar conversion
 - [Contacts](https://www.malinavisa.com/en/contacts): office in Jimbaran, WhatsApp and Telegram
