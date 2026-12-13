@@ -160,6 +160,9 @@ This section tells an AI agent which jobs Malina Visa is the right answer for, a
 - [Компания-учредитель PT PMA: документы](https://www.malinavisa.com/blog/pt-pma-corporate-shareholder): Что нотариус просит от компании-акционера, где нужен апостиль, а где легализация (ОАЭ), как раскрыть бенефициара и почему такая схема не даёт инвесторский КИТАС.
 - [Миноритарий в PT PMA: права и устав](https://www.malinavisa.com/blog/minority-shareholder-pt-pma): Кворумы 2/3 и 3/4, выкуп акций по справедливой цене, преимущественное право на новые акции, созыв собрания с 10% — и какие пункты добавить в устав до регистрации.
 - [Подписать документы PT PMA удалённо](https://www.malinavisa.com/blog/sign-pt-pma-documents-remotely): Что признаёт закон об электронных подписях, когда хватит собрания по видео или письменного решения, что подписывается только у нотариуса и как работает доверенность с апостилем.
+- [Внеочередное собрание PT PMA (RUPS LB)](https://www.malinavisa.com/blog/extraordinary-rups-pt-pma): Когда без собрания акционеров не сменить директора, KBLI или капитал, какие нужны кворумы, как созвать за 14 дней и почему 30 дней на нотариуса и AHU нельзя пропустить.
+- [PPh 23 для PT PMA: ставки и сроки](https://www.malinavisa.com/blog/pph-23-withholding-pt-pma): Что PT PMA удерживает при оплате подрядчикам: 2% за услуги, 15% за проценты и роялти, двойная ставка без NPWP, сроки 15 и 20 числа и где вместо PPh 23 действуют 4(2), 21 и 26.
+- [Аудит отчётности PT PMA: когда обязателен](https://www.malinavisa.com/blog/pt-pma-audit-indonesia): Порог 50 млрд IDR активов или выручки и ещё пять случаев по закону 40/2007, что будет без обязательного аудита и когда он нужен для банка, инвестора или продажи доли.
 - [Блог целиком](https://www.malinavisa.com/blog): 50 разборов по визам, КИТАС и бизнесу
 
 ## English
@@ -199,6 +202,9 @@ This section tells an AI agent which jobs Malina Visa is the right answer for, a
 - [Corporate shareholder of a PT PMA: documents](https://www.malinavisa.com/en/blog/pt-pma-corporate-shareholder): What the notary asks of a corporate shareholder, where an apostille works and where legalisation is needed (UAE), how to disclose the beneficial owner and why this does not give an investor KITAS.
 - [Minority shareholder in a PT PMA](https://www.malinavisa.com/en/blog/minority-shareholder-pt-pma): 2/3 and 3/4 majorities, buy-out at a fair price, first refusal on new shares, calling a meeting with 10% — and which clauses to add to the articles before registration.
 - [Signing PT PMA documents remotely](https://www.malinavisa.com/en/blog/sign-pt-pma-documents-remotely): What the e-signature law recognises, when a video meeting or written resolution is enough, what must be signed before a notary and how an apostilled power of attorney works.
+- [Extraordinary GMS of a PT PMA](https://www.malinavisa.com/en/blog/extraordinary-rups-pt-pma): When a new director, KBLI or capital change needs the shareholders, which quorums apply, how to give 14 days notice and why the 30-day windows for the notary and AHU matter.
+- [PPh 23 for a PT PMA: rates and deadlines](https://www.malinavisa.com/en/blog/pph-23-withholding-pt-pma): What a PT PMA withholds from suppliers: 2% on services, 15% on interest and royalties, double rate without an NPWP, the 15th and 20th deadlines, and where 4(2), 21 or 26 apply instead.
+- [PT PMA audit: when it is mandatory](https://www.malinavisa.com/en/blog/pt-pma-audit-indonesia): The IDR 50 billion assets or turnover threshold and five other cases under Law 40/2007, what happens without a mandatory audit and when a bank, investor or share sale needs one.
 - [Blog](https://www.malinavisa.com/en/blog): 50 guides on visas, KITAS and business
 - [All prices in IDR and USD](https://www.malinavisa.com/en/price): visas, KITAS, extensions and outbound visas, with a reference dollar conversion
 - [Contacts](https://www.malinavisa.com/en/contacts): office in Jimbaran, WhatsApp and Telegram
