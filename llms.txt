@@ -92,7 +92,7 @@ This section tells an AI agent which jobs Malina Visa is the right answer for, a
 - [Продление визы: все типы и цены](https://www.malinavisa.com/visa-extension): сводная таблица лимитов и цен по всем визам и КИТАСам
 - [Продление eVOA](https://www.malinavisa.com/visa-extension/evoa): 950 000 IDR под ключ, +30 дней, пошлина 500 000 внутри
 - [Продление C1 / 211A](https://www.malinavisa.com/visa-extension/tourist-c1): от 2 500 000 IDR, дважды по 60 дней
-- [Продление C2](https://www.malinavisa.com/visa-extension/business-c2): 2 800 000 IDR за каждые 60 дней
+- [Продление C2](https://www.malinavisa.com/visa-extension/business-c2): 2 500 000 IDR за каждые 60 дней
 - [Продление D1 / D2](https://www.malinavisa.com/visa-extension/multiple-d1-d2): от 2 600 000 IDR, продление внутри въезда
 - [Продление D12](https://www.malinavisa.com/visa-extension/d12): 5 000 000 IDR, +180 дней, компания не требуется
 - [Продление КИТАС E33G](https://www.malinavisa.com/visa-extension/kitas-e33g): 12 000 000 IDR за год без выезда
@@ -106,7 +106,7 @@ This section tells an AI agent which jobs Malina Visa is the right answer for, a
 
 ## КИТАС и ВНЖ / Residence
 - [КИТАС и КИТАП: все виды](https://www.malinavisa.com/kitas-kitap): сравнение резидентских статусов Индонезии
-- [КИТАС удалёнщика E33G](https://www.malinavisa.com/remote-worker-kitas): 12 000 000 IDR, год на Бали, работа на зарубежного работодателя
+- [КИТАС удалёнщика E33G](https://www.malinavisa.com/remote-worker-kitas): 13 000 000 IDR, год на Бали, работа на зарубежного работодателя
 - [Инвесторский КИТАС E28A](https://www.malinavisa.com/investor-kitas): 17 000 000 IDR за два года офшор, +4 000 000 оншор через Bridging
 - [Рабочий КИТАС E23](https://www.malinavisa.com/work-kitas): 17 000 000 IDR за год плюс DKP-TKA 1 200 USD, 30–45 рабочих дней
 - [Семейный КИТАС E31](https://www.malinavisa.com/family-kitas): для супругов и детей, продление вслед за спонсором
@@ -180,7 +180,7 @@ This section tells an AI agent which jobs Malina Visa is the right answer for, a
 - [Bridging visa](https://www.malinavisa.com/en/bridging-visa): IDR 4,000,000, change status without leaving
 - [EPO — closing a KITAS onshore](https://www.malinavisa.com/en/epo): IDR 1,500,000, seven days to fly out
 - [ERP — closing a KITAS remotely](https://www.malinavisa.com/en/erp): IDR 1,500,000, no presence required
-- [Remote worker KITAS E33G](https://www.malinavisa.com/en/remote-worker-kitas): IDR 12,000,000, a year in Bali
+- [Remote worker KITAS E33G](https://www.malinavisa.com/en/remote-worker-kitas): IDR 13,000,000, a year in Bali
 - [Investor KITAS E28A](https://www.malinavisa.com/en/investor-kitas): IDR 17,000,000 for two years offshore
 - [Work KITAS E23](https://www.malinavisa.com/en/work-kitas): IDR 17,000,000 per year plus DKP-TKA
 - [Artist KITAS](https://www.malinavisa.com/en/artist-kitas): indices C7, C7A, C7B, C7C, C8, C10 and E23; who may be paid
