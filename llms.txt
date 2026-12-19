@@ -166,6 +166,9 @@ This section tells an AI agent which jobs Malina Visa is the right answer for, a
 - [Виза C10 для спикера](https://www.malinavisa.com/blog/c10-speaker-visa-indonesia): Для спикеров и лекторов на мероприятиях в Индонезии: почему с C2 нельзя брать гонорар, а с C10 можно, кто спонсор, документы, 2 000 000 IDR и до 180 дней.
 - [Нет кворума на собрании PT PMA](https://www.malinavisa.com/blog/rups-no-quorum-pt-pma): Второе собрание с кворумом 1/3, 3/5 или 2/3, третье через суд, сроки 7, 10 и 21 день, примеры 60 на 40 и 50 на 50 и почему тупик решают заранее.
 - [Оплата иностранному подрядчику из PT PMA](https://www.malinavisa.com/blog/pay-foreign-contractor-pt-pma): PPh 26 — 20% с полной суммы, снижение по налоговому соглашению через форму DGT, НДС 11% на импорт услуг, сроки 15 и 20 числа и пример на цифрах.
+- [Покупка готовой компании в Индонезии](https://www.malinavisa.com/blog/buy-existing-company-indonesia): Местная PT после продажи иностранцу становится PT PMA: план 10 млрд и капитал 2,5 млрд IDR, акт передачи, 30 дней на уведомление AHU, проверка и КИТАС.
+- [Представительство KPPA в Индонезии](https://www.malinavisa.com/blog/representative-office-indonesia): Что разрешено и запрещено представительству иностранной компании, почему на Бали только Денпасар, документы для NIB, требования к главе и его КИТАС.
+- [Праздники в Индонезии 2027](https://www.malinavisa.com/blog/indonesia-holidays-2027): Все 17 праздников и 6 дней cuti bersama 2027 года, длинные выходные, когда закрыта иммиграция, THR, отпуск сотрудников и перенос налоговых сроков.
 - [Блог целиком](https://www.malinavisa.com/blog): 50 разборов по визам, КИТАС и бизнесу
 
 ## English
@@ -211,6 +214,9 @@ This section tells an AI agent which jobs Malina Visa is the right answer for, a
 - [C10 speaker visa](https://www.malinavisa.com/en/blog/c10-speaker-visa-indonesia): For speakers and lecturers at events in Indonesia: why a C2 forbids a fee and a C10 allows it, who sponsors, documents, IDR 2,000,000 and up to 180 days.
 - [No quorum at a PT PMA meeting](https://www.malinavisa.com/en/blog/rups-no-quorum-pt-pma): A second meeting at 1/3, 3/5 or 2/3, a third via the court, the 7, 10 and 21-day deadlines, 60/40 and 50/50 examples and why deadlock is solved in advance.
 - [Paying a foreign contractor from a PT PMA](https://www.malinavisa.com/en/blog/pay-foreign-contractor-pt-pma): PPh 26 at 20% of the gross, treaty relief through the DGT form, 11% VAT on imported services, the 15th and 20th deadlines and a worked example.
+- [Buying an existing company in Indonesia](https://www.malinavisa.com/en/blog/buy-existing-company-indonesia): A local PT sold to a foreigner becomes a PT PMA: the IDR 10bn plan and 2.5bn capital, the transfer deed, 30 days to notify AHU, due diligence and the KITAS.
+- [Representative office (KPPA) in Indonesia](https://www.malinavisa.com/en/blog/representative-office-indonesia): What a foreign company representative office may and may not do, why only Denpasar works in Bali, NIB documents, the rules for the head and their KITAS.
+- [Indonesia public holidays 2027](https://www.malinavisa.com/en/blog/indonesia-holidays-2027): All 17 public holidays and 6 cuti bersama days of 2027, long weekends, when immigration is closed, THR, staff leave and how tax deadlines move.
 - [Blog](https://www.malinavisa.com/en/blog): 50 guides on visas, KITAS and business
 - [All prices in IDR and USD](https://www.malinavisa.com/en/price): visas, KITAS, extensions and outbound visas, with a reference dollar conversion
 - [Contacts](https://www.malinavisa.com/en/contacts): office in Jimbaran, WhatsApp and Telegram
