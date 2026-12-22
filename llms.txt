@@ -169,6 +169,9 @@ This section tells an AI agent which jobs Malina Visa is the right answer for, a
 - [Покупка готовой компании в Индонезии](https://www.malinavisa.com/blog/buy-existing-company-indonesia): Местная PT после продажи иностранцу становится PT PMA: план 10 млрд и капитал 2,5 млрд IDR, акт передачи, 30 дней на уведомление AHU, проверка и КИТАС.
 - [Представительство KPPA в Индонезии](https://www.malinavisa.com/blog/representative-office-indonesia): Что разрешено и запрещено представительству иностранной компании, почему на Бали только Денпасар, документы для NIB, требования к главе и его КИТАС.
 - [Праздники в Индонезии 2027](https://www.malinavisa.com/blog/indonesia-holidays-2027): Все 17 праздников и 6 дней cuti bersama 2027 года, длинные выходные, когда закрыта иммиграция, THR, отпуск сотрудников и перенос налоговых сроков.
+- [Ответственность директора PT PMA](https://www.malinavisa.com/blog/director-liability-pt-pma): Когда директор отвечает своим имуществом: убытки по вине, банкротство, ложная отчётность, налоговый долг от 100 млн IDR и запрет на выезд — и как защититься документами.
+- [Трансфертные цены для PT PMA](https://www.malinavisa.com/blog/transfer-pricing-documentation-pt-pma): Пороги PMK 172/2023 — 50, 20 и 5 млрд IDR, правило ставки ниже 22% для учредителя в ОАЭ или Сингапуре, срок 30 апреля и уведомление CbCR до 31 декабря.
+- [Налог с зарплаты PPh 21 по TER](https://www.malinavisa.com/blog/pph-21-ter-payroll-pt-pma): Категории A, B, C, что входит в базу, пример с окладом 10 млн IDR, декабрьский пересчёт по шкале 5–35%, THR и сроки 15 и 20 числа.
 - [Блог целиком](https://www.malinavisa.com/blog): 50 разборов по визам, КИТАС и бизнесу
 
 ## English
@@ -217,6 +220,9 @@ This section tells an AI agent which jobs Malina Visa is the right answer for, a
 - [Buying an existing company in Indonesia](https://www.malinavisa.com/en/blog/buy-existing-company-indonesia): A local PT sold to a foreigner becomes a PT PMA: the IDR 10bn plan and 2.5bn capital, the transfer deed, 30 days to notify AHU, due diligence and the KITAS.
 - [Representative office (KPPA) in Indonesia](https://www.malinavisa.com/en/blog/representative-office-indonesia): What a foreign company representative office may and may not do, why only Denpasar works in Bali, NIB documents, the rules for the head and their KITAS.
 - [Indonesia public holidays 2027](https://www.malinavisa.com/en/blog/indonesia-holidays-2027): All 17 public holidays and 6 cuti bersama days of 2027, long weekends, when immigration is closed, THR, staff leave and how tax deadlines move.
+- [PT PMA director liability](https://www.malinavisa.com/en/blog/director-liability-pt-pma): When a director pays personally: losses through fault, bankruptcy, misleading accounts, a tax debt of IDR 100 million and a travel ban — and how paperwork protects you.
+- [Transfer pricing for a PT PMA](https://www.malinavisa.com/en/blog/transfer-pricing-documentation-pt-pma): The PMK 172/2023 thresholds of IDR 50, 20 and 5 billion, the below-22% rule for a UAE or Singapore shareholder, the 30 April deadline and the CbCR notice by 31 December.
+- [PPh 21 payroll tax with TER](https://www.malinavisa.com/en/blog/pph-21-ter-payroll-pt-pma): Categories A, B, C, what goes into the base, a worked example on IDR 10 million, the December recalculation at 5–35%, THR and the 15th and 20th deadlines.
 - [Blog](https://www.malinavisa.com/en/blog): 50 guides on visas, KITAS and business
 - [All prices in IDR and USD](https://www.malinavisa.com/en/price): visas, KITAS, extensions and outbound visas, with a reference dollar conversion
 - [Contacts](https://www.malinavisa.com/en/contacts): office in Jimbaran, WhatsApp and Telegram
