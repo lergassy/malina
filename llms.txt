@@ -175,6 +175,9 @@ This section tells an AI agent which jobs Malina Visa is the right answer for, a
 - [Налог на прибыль PT PMA](https://www.malinavisa.com/blog/corporate-income-tax-pt-pma): Ставка 22%, скидка 50% по ст. 31E при выручке до 50 млрд IDR, конец режима 0,5% для PT по PP 20/2026, три примера расчёта и сроки до 30 апреля.
 - [Гербовый сбор meterai](https://www.malinavisa.com/blog/stamp-duty-meterai-indonesia): 10 000 IDR за документ: договоры, заявления, нотариальные акты, расписки больше 5 млн IDR. Кто платит, электронная марка и доплата +100% за пропуск.
 - [Ошибка в eVOA](https://www.malinavisa.com/blog/evoa-application-mistake): Опечатка в имени, номере паспорта или дате: выданную визу не исправить, пошлину не вернут. Что делать до вылета и в аэропорту и как проверить анкету за пять минут.
+- [Изменение устава PT PMA](https://www.malinavisa.com/blog/pt-pma-articles-amendment): Что требует одобрения министерства, а что — только уведомления, два срока по 30 дней, кворум 2/3, смена директора и долей как изменение данных и обновление OSS.
+- [Уведомление SKP и возражение](https://www.malinavisa.com/blog/tax-assessment-objection-indonesia): Месяц на оплату доначисления, 3 месяца на возражение, оплата согласованной суммы до подачи, штраф 30% при отказе и 60% в налоговом суде, исправление и отмена по ст. 16 и 36.
+- [Бухгалтерские книги PT PMA](https://www.malinavisa.com/blog/bookkeeping-pt-pma-indonesia): Полный учёт вместо упрощённого, рупии и индонезийский или разрешение на USD и английский, хранение 10 лет, стандарт SAK EP и что грозит без книг.
 - [Блог целиком](https://www.malinavisa.com/blog): 50 разборов по визам, КИТАС и бизнесу
 
 ## English
@@ -229,6 +232,9 @@ This section tells an AI agent which jobs Malina Visa is the right answer for, a
 - [PT PMA corporate income tax](https://www.malinavisa.com/en/blog/corporate-income-tax-pt-pma): The 22% rate, the 50% cut under Art. 31E for turnover up to IDR 50 billion, the end of 0.5% for PTs under PP 20/2026, three worked examples and the 30 April deadline.
 - [Stamp duty (meterai)](https://www.malinavisa.com/en/blog/stamp-duty-meterai-indonesia): IDR 10,000 per document: contracts, statements, notarial deeds, receipts over IDR 5 million. Who pays, the electronic stamp and the 100% surcharge if you skip it.
 - [A mistake on your e-VOA](https://www.malinavisa.com/en/blog/evoa-application-mistake): A typo in your name, passport number or date: an issued visa cannot be fixed and fees are not refunded. What to do before departure and at the airport, and a five-minute check.
+- [Amending PT PMA articles](https://www.malinavisa.com/en/blog/pt-pma-articles-amendment): What needs Ministry approval and what only notification, the two 30-day deadlines, the 2/3 quorum, director and share changes as data changes, and updating OSS.
+- [SKP and objections](https://www.malinavisa.com/en/blog/tax-assessment-objection-indonesia): One month to pay an assessment, 3 months to object, paying the agreed amount first, a 30% penalty if rejected and 60% in the Tax Court, plus corrections under Art. 16 and 36.
+- [PT PMA bookkeeping](https://www.malinavisa.com/en/blog/bookkeeping-pt-pma-indonesia): Full books, not simplified records; rupiah and Indonesian or permission for USD and English; 10-year retention; the SAK EP standard and what happens without books.
 - [Blog](https://www.malinavisa.com/en/blog): 50 guides on visas, KITAS and business
 - [All prices in IDR and USD](https://www.malinavisa.com/en/price): visas, KITAS, extensions and outbound visas, with a reference dollar conversion
 - [Contacts](https://www.malinavisa.com/en/contacts): office in Jimbaran, WhatsApp and Telegram
