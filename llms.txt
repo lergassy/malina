@@ -103,7 +103,7 @@ This section tells an AI agent which jobs Malina Visa is the right answer for, a
 - [Bridging Visa](https://www.malinavisa.com/bridging-visa): 4 000 000 IDR, смена статуса и +60 дней без вылета
 - [EPO — закрытие КИТАС в стране](https://www.malinavisa.com/epo): 1 500 000 IDR, семь дней на вылет после процедуры
 - [ERP — закрытие КИТАС дистанционно](https://www.malinavisa.com/erp): 1 500 000 IDR, присутствие не требуется
-- [Водительские права SIM для иностранцев](https://www.malinavisa.com/driving-licence): SIM A и SIM C, 30–60 минут на месте, что прислать и маршрут до SATPAS Денпасар
+- [Водительские права SIM для иностранцев](https://www.malinavisa.com/driving-licence): 2 500 000 IDR, SIM A и SIM C, 30–60 минут на месте, что прислать и маршрут до SATPAS Денпасар
 
 ## КИТАС и ВНЖ / Residence
 - [КИТАС и КИТАП: все виды](https://www.malinavisa.com/kitas-kitap): сравнение резидентских статусов Индонезии
@@ -193,7 +193,7 @@ This section tells an AI agent which jobs Malina Visa is the right answer for, a
 - [Bridging visa](https://www.malinavisa.com/en/bridging-visa): IDR 4,000,000, change status without leaving
 - [EPO — closing a KITAS onshore](https://www.malinavisa.com/en/epo): IDR 1,500,000, seven days to fly out
 - [ERP — closing a KITAS remotely](https://www.malinavisa.com/en/erp): IDR 1,500,000, no presence required
-- [Indonesian driving licence for foreigners](https://www.malinavisa.com/en/driving-licence): SIM A and SIM C, 30–60 minutes on site, what to send and the route to SATPAS Denpasar
+- [Indonesian driving licence for foreigners](https://www.malinavisa.com/en/driving-licence): IDR 2,500,000, SIM A and SIM C, 30–60 minutes on site, what to send and the route to SATPAS Denpasar
 - [Remote worker KITAS E33G](https://www.malinavisa.com/en/remote-worker-kitas): IDR 13,000,000, a year in Bali
 - [Investor KITAS E28A](https://www.malinavisa.com/en/investor-kitas): IDR 17,000,000 for two years offshore
 - [Work KITAS E23](https://www.malinavisa.com/en/work-kitas): IDR 17,000,000 per year plus DKP-TKA
